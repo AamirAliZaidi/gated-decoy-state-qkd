@@ -1,0 +1,13 @@
+protocol,distance_to_cutoff_km,loss_share_network_alone_pct,loss_share_with_gate_pct,share_of_all_points_pct
+bb84,last point,73.8926,27.3192,2.063
+bb84,0 to 0.5,11.886,-0.0037,1.3616
+bb84,0.5 to 1,6.3923,0.0005,1.4606
+bb84,1 to 2,2.7227,0.0014,1.3369
+bb84,2 to 5,1.0882,0.5199,1.9723
+bb84,above 5,4.0183,3.9221,91.8056
+mdi,last point,75.4893,29.4287,2.6624
+mdi,0 to 0.5,17.3258,-0.0033,1.9702
+mdi,0.5 to 1,3.2619,-0.001,1.5868
+mdi,1 to 2,1.4677,-0.0015,1.7465
+mdi,2 to 5,0.95,0.1762,2.8009
+mdi,above 5,1.5053,1.4446,89.2332

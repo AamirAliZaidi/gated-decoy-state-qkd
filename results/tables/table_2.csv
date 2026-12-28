@@ -1,0 +1,6 @@
+row,BB84 Flag,BB84 Caught,BB84 AUC,"BB84 Coverage, all","BB84 Coverage, last",MDI-QKD Flag,MDI-QKD Caught,MDI-QKD AUC,"MDI-QKD Coverage, all","MDI-QKD Coverage, last"
+Distance to the cutoff,6.9,100.0,0.990,,,9.9,100.0,0.990,,
+Seed disagreement,5.0,87.7,0.983,,,4.4,47.4,0.941,,
+Formula check,0.1,8.6,0.543,,,0.2,9.9,0.549,,
+"Bound, all points",0.0,0.0,,95.1,5.7,0.0,0.0,,95.0,14.4
+"Bound, binned",4.5,99.9,0.992,95.2,96.2,5.3,97.3,0.991,94.8,96.1

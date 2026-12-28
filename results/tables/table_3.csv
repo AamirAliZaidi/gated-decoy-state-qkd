@@ -1,0 +1,7 @@
+row,BB84 Ratio,BB84 Fail,BB84 Sent,BB84 Time (ms),MDI-QKD Ratio,MDI-QKD Fail,MDI-QKD Sent,MDI-QKD Time (ms)
+Network alone,99.53,1.51,0,0.017,99.15,2.52,0,0.012
+"Gate, short search",99.71,0.61,7.6,0.37,99.55,0.94,10.7,0.52
+Always short search,99.72,0.61,100,3.9,99.55,0.94,100,3.3
+"Gate, converged search",99.85,0.13,7.6,2.3,99.74,0.25,10.7,9.9
+Always converged search,99.87,0.13,100,31,99.75,0.25,100,65
+Search from scratch,96.6,3.4,100,107,82.6,17.4,100,280

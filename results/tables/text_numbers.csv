@@ -1,0 +1,28 @@
+row,BB84,MDI-QKD
+Mean ratio on fresh curves (%),"99.53 [99.48, 99.58]","99.15 [99.08, 99.22]"
+Last points: share of all points (%),2.1,2.7
+Last points: share of the loss (%),74,75
+Last points: mean ratio (%),83.2,76.0
+Last points: worst and best network (%),"59, 97","46, 89"
+Steps beyond the range where the network clearly leads,13 of 13,13 of 13
+Network over 80% beyond the distance limit (%),12.0,46.5
+Wrong inputs: clear wins of the trees and of the network,"8, 1","5, 4"
+Wrong inputs: search finds no key at up to (%),11,19
+Cutoff polynomial: error on fresh curves (km),0.08,0.07
+Largest overestimate of the cutoff (km),0.17,0.18
+"Farthest failure from the cutoff, D (km)",1.875,2.250
+"Threshold from the training curves, d0 (km)",3,4
+Distance rule from 0.5 decades of dark counts on: caught (%),0 to 0,32 to 57
+"Farthest dark-count bin: network, gate (%)","85, 97","85, 94"
+Distance rule with one wrong input: caught (%),30 to 96,24 to 92
+Distance rule with three wrong inputs: caught (%),49,29
+Failures of the five networks,915,1183
+Failures flagged by the gate,915,1183
+Failures left after the search,78,117
+"Left at the last point, left without a key","78, 77","117, 117"
+Curves with a failure,243,250
+"Curves missed at most, 95% confidence (%)",1.2,1.2
+Searching all points adds at most (points),0.02,0.01
+Time factor of searching all points,13,7
+Cutoff-aware network: ratio at the last point (%),98.1,91.9
+Largest gain over the stored optimum (%),1.1,1.7
